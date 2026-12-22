@@ -639,14 +639,14 @@ summary:focus-visible {
   color: var(--text);
 }
 
-/* Subtle scroll reveal (progressive, respects reduced motion) */
-.reveal {
+/* Subtle scroll reveal (progressive: visible without JS, animates only when html.js-reveal is set) */
+html.js-reveal .reveal {
   opacity: 0;
   transform: translateY(18px);
   transition: opacity 0.55s var(--ease-out), transform 0.55s var(--ease-out);
 }
 
-.reveal.is-visible {
+html.js-reveal .reveal.is-visible {
   opacity: 1;
   transform: translateY(0);
 }

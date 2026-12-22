@@ -13,7 +13,7 @@
       btns[i].textContent = next === "en" ? "TR" : "EN";
       btns[i].setAttribute(
         "aria-label",
-        next === "en" ? "Switch language to Turkish" : "Dili Ingilizceye cevir"
+        next === "en" ? "Switch language to Turkish" : "Dili İngilizceye çevir"
       );
     }
     try {
@@ -23,16 +23,25 @@
     }
   }
 
-  var initialLang = "en";
-  try {
-    var saved = localStorage.getItem(STORAGE_KEY);
-    if (saved === "tr" || saved === "en") {
-      initialLang = saved;
+  function detectInitialLang() {
+    try {
+      var params = new URLSearchParams(window.location.search);
+      var qLang = (params.get("lang") || "").toLowerCase();
+      if (qLang === "tr" || qLang === "en") return qLang;
+    } catch (err) {
+      // Ignore URL parsing errors.
     }
-  } catch (err) {
-    initialLang = "en";
+    try {
+      var saved = localStorage.getItem(STORAGE_KEY);
+      if (saved === "tr" || saved === "en") return saved;
+    } catch (err) {
+      // Storage may be unavailable.
+    }
+    var navLang = ((navigator.language || navigator.userLanguage || "") + "").toLowerCase();
+    return navLang.indexOf("tr") === 0 ? "tr" : "en";
   }
-  applyLang(initialLang);
+
+  applyLang(detectInitialLang());
 
   var toggles = document.querySelectorAll("[data-lang-toggle]");
   for (var t = 0; t < toggles.length; t++) {
@@ -47,11 +56,8 @@
     window.matchMedia &&
     window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-  if (reduceMotion || !("IntersectionObserver" in window)) {
-    for (var r = 0; r < reveals.length; r++) {
-      reveals[r].classList.add("is-visible");
-    }
-  } else {
+  if (!reduceMotion && "IntersectionObserver" in window && reveals.length > 0) {
+    html.classList.add("js-reveal");
     var observer = new IntersectionObserver(
       function (entries) {
         for (var e = 0; e < entries.length; e++) {
