@@ -7,18 +7,23 @@
   <meta name="description" content="Player support, FAQ, purchase restoration, and privacy help for REM Defence.">
   <link rel="canonical" href="https://remdefence.com/support/">
   <link rel="icon" type="image/png" href="/assets/img/favicon-64.png">
-  <meta name="theme-color" content="#0A0F1E">
+  <meta name="theme-color" content="#060A16">
   <link rel="stylesheet" href="/assets/styles.css">
 </head>
 <body>
-  <header class="site-nav">
-    <div class="container nav-inner">
+  <a class="skip-link" href="#main-content">
+    <span class="lang-en">Skip to content</span>
+    <span class="lang-tr">İçeriğe geç</span>
+  </a>
+
+  <div class="island-wrap">
+    <header class="island-nav">
       <a class="brand" href="/">
         <img src="/assets/img/icon-72.png" alt="REM Defence app icon" width="34" height="34">
         <span>REM Defence</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
-        <a class="hide-mobile" href="/">
+        <a href="/">
           <span class="lang-en">Home</span>
           <span class="lang-tr">Ana Sayfa</span>
         </a>
@@ -34,12 +39,28 @@
           <span class="lang-en">Privacy</span>
           <span class="lang-tr">Gizlilik</span>
         </a>
-        <button class="lang-toggle" type="button" data-lang-toggle>TR</button>
       </nav>
-    </div>
-  </header>
+      <div class="nav-actions">
+        <button class="lang-toggle" type="button" data-lang-toggle>TR</button>
+        <button class="hamburger" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+  </div>
 
-  <main>
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <button class="mobile-drawer-close" type="button" data-menu-close aria-label="Close">&times;</button>
+    <nav aria-label="Mobile navigation">
+      <a href="/"><span class="lang-en">Home</span><span class="lang-tr">Ana Sayfa</span></a>
+      <a href="/support/"><span class="lang-en">Support</span><span class="lang-tr">Destek</span></a>
+      <a href="/terms/"><span class="lang-en">Terms</span><span class="lang-tr">Koşullar</span></a>
+      <a href="/privacy/"><span class="lang-en">Privacy</span><span class="lang-tr">Gizlilik</span></a>
+    </nav>
+  </div>
+
+  <main id="main-content">
     <section class="page-hero">
       <div class="container">
         <h1 class="page-title">
@@ -55,7 +76,7 @@
 
     <section class="prose-shell">
       <div class="container">
-        <div class="info-box prose">
+        <div class="info-box prose"><div class="info-box-inner">
           <p>
             <span class="lang-en"><strong>Email Support:</strong> <a href="mailto:support@remdefence.com">support@remdefence.com</a></span>
             <span class="lang-tr"><strong>E-posta Desteği:</strong> <a href="mailto:support@remdefence.com">support@remdefence.com</a></span>
@@ -64,7 +85,7 @@
             <span class="lang-en">When reporting an issue, please include your device model, OS version, night/realm number, and a brief screenshot if possible.</span>
             <span class="lang-tr">Sorun bildirirken lütfen cihaz modelinizi, işletim sistemi sürümünüzü, gece/diyar numarasını ve mümkünse ekran görüntüsünü ekleyin.</span>
           </p>
-        </div>
+        </div></div>
 
         <div class="faq-list lang-en">
           <details class="faq-item">

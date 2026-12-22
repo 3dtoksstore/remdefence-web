@@ -5,18 +5,18 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Page Not Found | REM Defence</title>
   <link rel="icon" type="image/png" href="/assets/img/favicon-64.png">
-  <meta name="theme-color" content="#0A0F1E">
+  <meta name="theme-color" content="#060A16">
   <link rel="stylesheet" href="/assets/styles.css">
 </head>
 <body>
-  <header class="site-nav">
-    <div class="container nav-inner">
+  <div class="island-wrap">
+    <header class="island-nav">
       <a class="brand" href="/">
         <img src="/assets/img/icon-72.png" alt="REM Defence app icon" width="34" height="34">
         <span>REM Defence</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
-        <a class="hide-mobile" href="/">
+        <a href="/">
           <span class="lang-en">Home</span>
           <span class="lang-tr">Ana Sayfa</span>
         </a>
@@ -28,10 +28,25 @@
           <span class="lang-en">Privacy</span>
           <span class="lang-tr">Gizlilik</span>
         </a>
-        <button class="lang-toggle" type="button" data-lang-toggle>TR</button>
       </nav>
-    </div>
-  </header>
+      <div class="nav-actions">
+        <button class="lang-toggle" type="button" data-lang-toggle>TR</button>
+        <button class="hamburger" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+  </div>
+
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <button class="mobile-drawer-close" type="button" data-menu-close aria-label="Close">&times;</button>
+    <nav aria-label="Mobile navigation">
+      <a href="/"><span class="lang-en">Home</span><span class="lang-tr">Ana Sayfa</span></a>
+      <a href="/support/"><span class="lang-en">Support</span><span class="lang-tr">Destek</span></a>
+      <a href="/privacy/"><span class="lang-en">Privacy</span><span class="lang-tr">Gizlilik</span></a>
+    </nav>
+  </div>
 
   <main>
     <section class="hero">

@@ -14,23 +14,32 @@
   <meta property="og:description" content="Guide the Dream Keeper across 100 nocturnal stages, carry and merge towers live, and protect your sleep sanctuary.">
   <meta property="og:url" content="https://remdefence.com/">
   <meta property="og:image" content="https://remdefence.com/assets/img/og-card.jpg">
-  <meta name="twitter:card" content="summary">
-  <meta name="theme-color" content="#0A0F1E">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#060A16">
   <link rel="stylesheet" href="/assets/styles.css">
 </head>
 <body>
-  <header class="site-nav">
-    <div class="container nav-inner">
+  <a class="skip-link" href="#main-content">
+    <span class="lang-en">Skip to content</span>
+    <span class="lang-tr">İçeriğe geç</span>
+  </a>
+
+  <div class="island-wrap">
+    <header class="island-nav">
       <a class="brand" href="/">
         <img src="/assets/img/icon-72.png" alt="REM Defence app icon" width="34" height="34">
         <span>REM Defence</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
-        <a class="hide-mobile" href="#overview">
-          <span class="lang-en">Overview</span>
-          <span class="lang-tr">Genel Bakış</span>
+        <a href="#systems">
+          <span class="lang-en">Systems</span>
+          <span class="lang-tr">Mekanik</span>
         </a>
-        <a class="hide-mobile" href="#realms">
+        <a href="#arsenal">
+          <span class="lang-en">Arsenal</span>
+          <span class="lang-tr">Kuleler</span>
+        </a>
+        <a href="#realms">
           <span class="lang-en">Realms</span>
           <span class="lang-tr">Diyarlar</span>
         </a>
@@ -42,16 +51,51 @@
           <span class="lang-en">Privacy</span>
           <span class="lang-tr">Gizlilik</span>
         </a>
-        <button class="lang-toggle" type="button" data-lang-toggle>TR</button>
       </nav>
-    </div>
-  </header>
+      <div class="nav-actions">
+        <button class="lang-toggle" type="button" data-lang-toggle>TR</button>
+        <button class="hamburger" type="button" data-menu-toggle aria-expanded="false" aria-controls="mobile-drawer" aria-label="Menu">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+  </div>
 
-  <main>
+  <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+    <button class="mobile-drawer-close" type="button" data-menu-close aria-label="Close">&times;</button>
+    <nav aria-label="Mobile navigation">
+      <a href="#systems">
+        <span class="lang-en">Systems</span>
+        <span class="lang-tr">Mekanik</span>
+      </a>
+      <a href="#arsenal">
+        <span class="lang-en">Arsenal</span>
+        <span class="lang-tr">Kuleler</span>
+      </a>
+      <a href="#realms">
+        <span class="lang-en">Realms</span>
+        <span class="lang-tr">Diyarlar</span>
+      </a>
+      <a href="/support/">
+        <span class="lang-en">Support</span>
+        <span class="lang-tr">Destek</span>
+      </a>
+      <a href="/privacy/">
+        <span class="lang-en">Privacy</span>
+        <span class="lang-tr">Gizlilik</span>
+      </a>
+    </nav>
+  </div>
+
+  <main id="main-content">
     <section class="hero">
+      <div class="hero-backdrop" aria-hidden="true">
+        <img src="/assets/img/hero-keyart.jpg" alt="" width="1920" height="1080" loading="eager">
+      </div>
       <div class="container hero-grid">
         <div>
-          <p class="eyebrow">iOS &amp; Android</p>
+          <p class="eyebrow-pill">iOS &amp; Android</p>
           <h1 class="hero-title">
             <span class="lang-en">Defend the dream before the pulse breaks.</span>
             <span class="lang-tr">Nabız kırılmadan rüyanı koru.</span>
@@ -61,9 +105,10 @@
             <span class="lang-tr">Uyku Bekçisi ile 100 geceyi savun, kuleleri canlı taşıyıp birleştir ve yükselen kabusları durdur.</span>
           </p>
           <div class="cta-row">
-            <a class="btn btn-primary" href="#realms">
-              <span class="lang-en">Explore Realms</span>
-              <span class="lang-tr">Diyarları Gör</span>
+            <a class="btn btn-primary" href="#arsenal">
+              <span class="lang-en">Explore the Arsenal</span>
+              <span class="lang-tr">Kuleleri İncele</span>
+              <span class="btn-icon" aria-hidden="true">&#8599;</span>
             </a>
             <a class="btn btn-secondary" href="/support/">
               <span class="lang-en">Player Support</span>
@@ -71,83 +116,184 @@
             </a>
           </div>
         </div>
-        <div class="hero-visual">
-          <div class="phone-frame">
+
+        <div class="hero-stage">
+          <img class="hero-cutout hero-cutout-spire" src="/assets/img/portraits/astral-spire.png" alt="Astral Spire 3D tower model" width="420" height="420" loading="eager">
+          <div class="hero-phone">
             <img src="/assets/img/hero-night.jpg" alt="REM Defence night stage showing the floating island sanctuary, glowing portal, and dream towers" width="590" height="1280" loading="eager">
+          </div>
+          <img class="hero-cutout hero-cutout-guardian" src="/assets/img/portraits/guardian.png" alt="Dream Keeper 3D character model holding a brass lantern" width="420" height="420" loading="eager">
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="systems">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title">
+            <span class="lang-en">Every wave rides your sleep heartbeat.</span>
+            <span class="lang-tr">Her dalga uyku nabzınla birlikte yükselir.</span>
+          </h2>
+          <p class="section-lead">
+            <span class="lang-en">Shift deeper from N1 to Lucid REM for stronger Dust payouts and higher-tier summons while balancing BPM pressure.</span>
+            <span class="lang-tr">Nabız baskısını dengede tutarak N1'den Lüsid REM'e derinleş; daha yüksek Rüya Tozu ve Sv2 çağırma şansı kazan.</span>
+          </p>
+        </div>
+
+        <div class="systems-grid">
+          <div class="bezel-outer spotlight-card reveal">
+            <div class="bezel-inner stage-panel">
+              <div class="segmented" role="tablist" aria-label="Sleep Stages">
+                <button class="seg-btn" type="button" role="tab" aria-selected="true" data-stage="N1">N1</button>
+                <button class="seg-btn" type="button" role="tab" aria-selected="false" data-stage="N2">N2</button>
+                <button class="seg-btn" type="button" role="tab" aria-selected="false" data-stage="N3">N3</button>
+                <button class="seg-btn" type="button" role="tab" aria-selected="false" data-stage="REM">REM</button>
+              </div>
+
+              <div class="pulse-readout">
+                <div>
+                  <p class="bpm-value tabular"><span id="sim-bpm">72</span><span class="bpm-unit">BPM</span></p>
+                </div>
+                <div>
+                  <h3 class="stage-name" id="sim-name">N1 Falling Asleep</h3>
+                  <p class="stage-desc" id="sim-desc">Calm baseline rhythm. Ideal for establishing Lullaby Bells, unlocking pads, and reading enemy lanes before pressure rises.</p>
+                </div>
+              </div>
+
+              <div class="pulse-track" aria-hidden="true">
+                <div class="pulse-bar" id="sim-bar"></div>
+              </div>
+
+              <div class="metrics-row">
+                <div class="metric-chip">
+                  <span class="metric-label">
+                    <span class="lang-en">Dust Payout</span>
+                    <span class="lang-tr">Toz Çarpanı</span>
+                  </span>
+                  <strong class="metric-val tabular" id="sim-dust">1.0x</strong>
+                </div>
+                <div class="metric-chip">
+                  <span class="metric-label">
+                    <span class="lang-en">Enemy HP</span>
+                    <span class="lang-tr">Düşman Canı</span>
+                  </span>
+                  <strong class="metric-val tabular" id="sim-hp">1.00x</strong>
+                </div>
+                <div class="metric-chip">
+                  <span class="metric-label">
+                    <span class="lang-en">Lv2 Summon</span>
+                    <span class="lang-tr">Sv2 Çağırma</span>
+                  </span>
+                  <strong class="metric-val tabular" id="sim-lv2">8%</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="systems-visuals reveal">
+            <div class="mini-phone">
+              <img src="/assets/img/card-draft.jpg" alt="REM Defence dream card selection screen between waves" width="590" height="1280" loading="lazy">
+            </div>
+            <div class="mini-phone mini-phone-offset">
+              <img src="/assets/img/victory-chests.jpg" alt="REM Defence victory screen awarding an epic mystery chest" width="720" height="1280" loading="lazy">
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="section" id="overview">
+    <section class="section" id="arsenal">
       <div class="container">
         <div class="section-header reveal">
           <h2 class="section-title">
-            <span class="lang-en">Built for focused portrait play.</span>
-            <span class="lang-tr">Dikey ve odaklanmış oyun için tasarlandı.</span>
+            <span class="lang-en">17 handcrafted towers and nightmare bosses.</span>
+            <span class="lang-tr">17 özel kule ve kabus patronları.</span>
           </h2>
           <p class="section-lead">
-            <span class="lang-en">Every stage pairs tactical tower defense with active hero positioning and a rising sleep heartbeat.</span>
-            <span class="lang-tr">Her gece, taktiksel kule savunmasını aktif Bekçi hareketi ve yükselen uyku nabzı ile birleştirir.</span>
+            <span class="lang-en">Carry towers across the island with your Dream Keeper, merge matching tiers live, and socket runes from the Workshop.</span>
+            <span class="lang-tr">Uyku Bekçisi ile kuleleri ada boyunca taşı, eş kuleleri canlı birleştir ve Atölye rünleriyle güçlendir.</span>
           </p>
         </div>
 
-        <div class="bento-grid">
-          <article class="bento-card bento-span-7 bento-media reveal">
-            <div class="bento-media-copy">
-              <h3>
-                <span class="lang-en">Double-boss nights and deep sleep pacing</span>
-                <span class="lang-tr">Çift patronlu geceler ve derin uyku temposu</span>
-              </h3>
-              <p>
-                <span class="lang-en">Progress through N1, N2, N3, and REM sleep stages while managing heart rate pressure and active shields.</span>
-                <span class="lang-tr">N1, N2, N3 ve REM uyku evrelerinden geçerken nabız baskısını ve kalkanları dengede tut.</span>
-              </p>
-            </div>
-            <img src="/assets/img/realm-frost.jpg" alt="Frost Queen boss encounter inside a nocturnal ice realm in REM Defence" width="720" height="1280" loading="lazy">
-          </article>
+        <div class="codex-toolbar reveal">
+          <div class="segmented" role="tablist" aria-label="Arsenal Categories">
+            <button class="seg-btn" type="button" role="tab" aria-selected="true" data-codex-group="towers">
+              <span class="lang-en">Featured Towers (8)</span>
+              <span class="lang-tr">Öne Çıkan Kuleler (8)</span>
+            </button>
+            <button class="seg-btn" type="button" role="tab" aria-selected="false" data-codex-group="bosses">
+              <span class="lang-en">Nightmare Bosses (4)</span>
+              <span class="lang-tr">Kabus Patronları (4)</span>
+            </button>
+          </div>
+        </div>
 
-          <article class="bento-card bento-span-5 bento-text reveal">
-            <p class="bento-stat">100</p>
-            <div>
-              <h3>
-                <span class="lang-en">Nights across 10 dream realms</span>
-                <span class="lang-tr">10 rüya diyarında 100 gece</span>
-              </h3>
-              <p>
-                <span class="lang-en">Unlock 16 standard towers, the Lucid Mythic Astral Spire, mystery chests, and endless REM survival waves.</span>
-                <span class="lang-tr">16 standart kule, Lüsid efsane Astral Kule, gizem sandıkları ve sonsuz REM dalgalarını aç.</span>
-              </p>
+        <div class="codex-layout">
+          <div class="bezel-outer spotlight-card reveal">
+            <div class="bezel-inner specimen-inner">
+              <div class="specimen-stage">
+                <img id="codex-img" src="/assets/img/portraits/astral-spire.png" alt="Astral Spire" width="420" height="420" loading="lazy">
+              </div>
+              <div class="specimen-meta">
+                <span class="specimen-tag" id="codex-tag">Lucid Mythic · Silent</span>
+                <h3 class="specimen-name" id="codex-name">Astral Spire</h3>
+                <p class="specimen-desc" id="codex-desc">Twin precision beams strike nightmares while soothing nearby towers and lowering heartbeat pressure.</p>
+                <div class="specimen-stats" id="codex-stats"></div>
+              </div>
             </div>
-          </article>
+          </div>
 
-          <article class="bento-card bento-span-5 bento-text reveal">
-            <p class="bento-stat">17</p>
-            <div>
-              <h3>
-                <span class="lang-en">Towers to carry and merge live</span>
-                <span class="lang-tr">Canlı taşınıp birleştirilen kuleler</span>
-              </h3>
-              <p>
-                <span class="lang-en">Pick up towers directly with your Dream Keeper, relocate defenses mid-wave, and merge matching tiers.</span>
-                <span class="lang-tr">Uyku Bekçisi ile kuleleri doğrudan taşı, dalga ortasında savunmayı yenile ve eş kuleleri birleştir.</span>
-              </p>
-            </div>
-          </article>
+          <div class="codex-grid reveal" role="tablist" aria-label="Codex Entries">
+            <button class="codex-tile" type="button" role="tab" aria-selected="true" data-codex-id="astral-spire">
+              <img src="/assets/img/portraits/astral-spire.png" alt="" width="420" height="420" loading="lazy">
+              <span><span class="lang-en">Astral Spire</span><span class="lang-tr">Astral Kule</span></span>
+            </button>
+            <button class="codex-tile" type="button" role="tab" aria-selected="false" data-codex-id="lullaby-bell">
+              <img src="/assets/img/portraits/lullaby-bell.png" alt="" width="420" height="420" loading="lazy">
+              <span><span class="lang-en">Lullaby Bell</span><span class="lang-tr">Ninni Çanı</span></span>
+            </button>
+            <button class="codex-tile" type="button" role="tab" aria-selected="false" data-codex-id="hourglass">
+              <img src="/assets/img/portraits/hourglass.png" alt="" width="420" height="420" loading="lazy">
+              <span><span class="lang-en">Hourglass</span><span class="lang-tr">Kum Saati</span></span>
+            </button>
+            <button class="codex-tile" type="button" role="tab" aria-selected="false" data-codex-id="dream-mist">
+              <img src="/assets/img/portraits/dream-mist.png" alt="" width="420" height="420" loading="lazy">
+              <span><span class="lang-en">Dream Mist</span><span class="lang-tr">Rüya Sisi</span></span>
+            </button>
+            <button class="codex-tile" type="button" role="tab" aria-selected="false" data-codex-id="frost-prism">
+              <img src="/assets/img/portraits/frost-prism.png" alt="" width="420" height="420" loading="lazy">
+              <span><span class="lang-en">Frost Prism</span><span class="lang-tr">Ayaz Prizması</span></span>
+            </button>
+            <button class="codex-tile" type="button" role="tab" aria-selected="false" data-codex-id="shield-lantern">
+              <img src="/assets/img/portraits/shield-lantern.png" alt="" width="420" height="420" loading="lazy">
+              <span><span class="lang-en">Shield Lantern</span><span class="lang-tr">Kalkan Feneri</span></span>
+            </button>
+            <button class="codex-tile" type="button" role="tab" aria-selected="false" data-codex-id="obsidian-monolith">
+              <img src="/assets/img/portraits/obsidian-monolith.png" alt="" width="420" height="420" loading="lazy">
+              <span><span class="lang-en">Obsidian Monolith</span><span class="lang-tr">Obsidyen Monolit</span></span>
+            </button>
+            <button class="codex-tile" type="button" role="tab" aria-selected="false" data-codex-id="dawn-monument">
+              <img src="/assets/img/portraits/dawn-monument.png" alt="" width="420" height="420" loading="lazy">
+              <span><span class="lang-en">Dawn Monument</span><span class="lang-tr">Şafak Anıtı</span></span>
+            </button>
 
-          <article class="bento-card bento-span-7 bento-media reveal">
-            <div class="bento-media-copy">
-              <h3>
-                <span class="lang-en">Workshop loadout, runes, and alchemy</span>
-                <span class="lang-tr">Atölye destesi, rünler ve simya</span>
-              </h3>
-              <p>
-                <span class="lang-en">Socket runes into tower slots, fuse upgrades in the alchemy queue, and customize your sanctuary themes.</span>
-                <span class="lang-tr">Kule yuvalarına rün tak, simya sırasıyla geliştir ve rüya adanı kişiselleştir.</span>
-              </p>
-            </div>
-            <img src="/assets/img/workshop.jpg" alt="REM Defence Workshop screen featuring the Astral Spire and tower deck loadout" width="590" height="1280" loading="lazy">
-          </article>
+            <button class="codex-tile is-hidden" type="button" role="tab" aria-selected="false" data-codex-id="frost-queen">
+              <img src="/assets/img/portraits/frost-queen.png" alt="" width="420" height="420" loading="lazy">
+              <span><span class="lang-en">Frost Queen</span><span class="lang-tr">Ayaz Kraliçesi</span></span>
+            </button>
+            <button class="codex-tile is-hidden" type="button" role="tab" aria-selected="false" data-codex-id="obsidian-architect">
+              <img src="/assets/img/portraits/obsidian-architect.png" alt="" width="420" height="420" loading="lazy">
+              <span><span class="lang-en">Obsidian Architect</span><span class="lang-tr">Obsidyen Mimar</span></span>
+            </button>
+            <button class="codex-tile is-hidden" type="button" role="tab" aria-selected="false" data-codex-id="eclipse-titan">
+              <img src="/assets/img/portraits/eclipse-titan.png" alt="" width="420" height="420" loading="lazy">
+              <span><span class="lang-en">Eclipse Titan</span><span class="lang-tr">Tutulma Devi</span></span>
+            </button>
+            <button class="codex-tile is-hidden" type="button" role="tab" aria-selected="false" data-codex-id="eternal-waking">
+              <img src="/assets/img/portraits/eternal-waking.png" alt="" width="420" height="420" loading="lazy">
+              <span><span class="lang-en">Eternal Waking</span><span class="lang-tr">Ebedi Uyanış</span></span>
+            </button>
+          </div>
         </div>
       </div>
     </section>
@@ -156,63 +302,65 @@
       <div class="container">
         <div class="section-header reveal">
           <h2 class="section-title">
-            <span class="lang-en">Distinct worlds from twilight to eternal waking.</span>
-            <span class="lang-tr">Alacakaranlıktan sonsuz uyanışa uzanan diyarlar.</span>
+            <span class="lang-en">100 nights across 10 dream realms.</span>
+            <span class="lang-tr">10 rüya diyarında 100 gece.</span>
           </h2>
           <p class="section-lead">
-            <span class="lang-en">Each realm shifts lighting, valley monuments, water, and enemy silhouettes for readable mobile combat.</span>
-            <span class="lang-tr">Her diyar mobilde net okunabilirlik için ışığı, vadi anıtlarını, suyu ve düşman siluetlerini değiştirir.</span>
+            <span class="lang-en">Lighting, valley monuments, waterfalls, and wave pacing shift across every realm from twilight to daylight.</span>
+            <span class="lang-tr">Alacakaranlıktan gündüze kadar her diyarın ışığı, vadi anıtları, şelaleleri ve dalga ritmi değişir.</span>
           </p>
         </div>
 
-        <div class="gallery-grid">
-          <figure class="gallery-item reveal">
-            <div class="gallery-frame">
-              <img src="/assets/img/hero-night.jpg" alt="Nighttime sanctuary realm with lantern shrines and flowing cyan waterfalls" width="590" height="1280" loading="lazy">
-            </div>
-            <figcaption class="gallery-caption">
-              <strong>
-                <span class="lang-en">Night Sanctuary</span>
-                <span class="lang-tr">Gece Sığınağı</span>
-              </strong>
-              <span>
-                <span class="lang-en">Moonlit stone terraces, twin waterfalls, and early N1 waves.</span>
-                <span class="lang-tr">Ay ışıklı taş teraslar, ikiz şelaleler ve ilk N1 dalgaları.</span>
-              </span>
-            </figcaption>
-          </figure>
+        <div class="realm-layout">
+          <div class="realm-list reveal" role="tablist" aria-label="Dream Realms">
+            <button class="realm-btn" type="button" role="tab" aria-selected="true" data-realm="sanctuary">
+              <div>
+                <strong><span class="lang-en">Night Sanctuary</span><span class="lang-tr">Gece Sığınağı</span></strong>
+                <span><span class="lang-en">Moonlit lantern shrines, twin cyan waterfalls, and opening 8-wave runs.</span><span class="lang-tr">Ay ışıklı fener anıtları, ikiz şelaleler ve 8 dalgalık açılış geceleri.</span></span>
+              </div>
+              <span class="realm-meta tabular">01 &middot; N1</span>
+            </button>
 
-          <figure class="gallery-item reveal">
-            <div class="gallery-frame">
-              <img src="/assets/img/realm-frost.jpg" alt="Frost Queen boss marching through ice spires and crystal bridges" width="720" height="1280" loading="lazy">
-            </div>
-            <figcaption class="gallery-caption">
-              <strong>
-                <span class="lang-en">Frost Waterfall</span>
-                <span class="lang-tr">Ayaz Şelalesi</span>
-              </strong>
-              <span>
-                <span class="lang-en">Glacial spires, shielded towers, and double-boss encounters.</span>
-                <span class="lang-tr">Buzul sütunları, kalkanlı kuleler ve çift patron savaşları.</span>
-              </span>
-            </figcaption>
-          </figure>
+            <button class="realm-btn" type="button" role="tab" aria-selected="false" data-realm="library">
+              <div>
+                <strong><span class="lang-en">Crystal Library</span><span class="lang-tr">Kristal Kütüphane</span></strong>
+                <span><span class="lang-en">Amethyst obelisks surrounding nocturnal boss encounters.</span><span class="lang-tr">Gece patron savaşlarını çevreleyen ametist sütunlar.</span></span>
+              </div>
+              <span class="realm-meta tabular">04 &middot; 12W</span>
+            </button>
 
-          <figure class="gallery-item reveal">
-            <div class="gallery-frame">
-              <img src="/assets/img/realm-dawn.jpg" alt="Daytime marble temple realm with sunlit water channels" width="720" height="1280" loading="lazy">
+            <button class="realm-btn" type="button" role="tab" aria-selected="false" data-realm="frost">
+              <div>
+                <strong><span class="lang-en">Frost Waterfall</span><span class="lang-tr">Ayaz Şelalesi</span></strong>
+                <span><span class="lang-en">Glacial spires, shielded frontlines, and double-boss surges.</span><span class="lang-tr">Buzul kuleleri, kalkanlı ön saf ve çift patron dalgaları.</span></span>
+              </div>
+              <span class="realm-meta tabular">08 &middot; 2x Boss</span>
+            </button>
+
+            <button class="realm-btn" type="button" role="tab" aria-selected="false" data-realm="workshop">
+              <div>
+                <strong><span class="lang-en">Workshop &amp; Alchemy</span><span class="lang-tr">Atölye ve Simya</span></strong>
+                <span><span class="lang-en">Equip your deck, fuse tower runes, and unlock sanctuary skins.</span><span class="lang-tr">Desteni kur, kule rünlerini birleştir ve ada temalarını aç.</span></span>
+              </div>
+              <span class="realm-meta">Meta</span>
+            </button>
+
+            <button class="realm-btn" type="button" role="tab" aria-selected="false" data-realm="dawn">
+              <div>
+                <strong><span class="lang-en">Eternal Waking</span><span class="lang-tr">Sonsuz Uyanış</span></strong>
+                <span><span class="lang-en">High-contrast marble arenas built for the final 16-wave climb.</span><span class="lang-tr">Son 16 dalgalık tırmanış için yüksek kontrastlı mermer arenalar.</span></span>
+              </div>
+              <span class="realm-meta tabular">10 &middot; 16W</span>
+            </button>
+          </div>
+
+          <div class="realm-stage-wrap reveal">
+            <div class="bezel-outer realm-phone">
+              <div class="bezel-inner">
+                <img id="realm-img" src="/assets/img/hero-night.jpg" alt="Night Sanctuary realm in REM Defence with moonlit terraces and twin waterfalls" width="590" height="1280" loading="lazy">
+              </div>
             </div>
-            <figcaption class="gallery-caption">
-              <strong>
-                <span class="lang-en">Eternal Waking</span>
-                <span class="lang-tr">Sonsuz Uyanış</span>
-              </strong>
-              <span>
-                <span class="lang-en">High-contrast daylight arenas for endgame dream defence.</span>
-                <span class="lang-tr">İleri seviyeler için yüksek kontrastlı gündüz arenaları.</span>
-              </span>
-            </figcaption>
-          </figure>
+          </div>
         </div>
       </div>
     </section>
@@ -220,7 +368,7 @@
     <section class="section" id="compliance">
       <div class="container">
         <div class="section-header reveal">
-          <p class="eyebrow">Store &amp; Legal</p>
+          <p class="eyebrow-pill">Store &amp; Legal</p>
           <h2 class="section-title">
             <span class="lang-en">Transparent policies and direct player help.</span>
             <span class="lang-tr">Şeffaf politikalar ve doğrudan destek.</span>
@@ -232,49 +380,28 @@
         </div>
 
         <div class="hub-grid reveal">
-          <a class="hub-link" href="/privacy/">
-            <strong>
-              <span class="lang-en">Privacy Policy</span>
-              <span class="lang-tr">Gizlilik Politikası</span>
-            </strong>
-            <span>
-              <span class="lang-en">How local game saves, AdMob ads, UMP consent, ATT, and store purchases are handled.</span>
-              <span class="lang-tr">Yerel kayıt, AdMob reklamları, onay tercihleri, ATT ve mağaza satın alımları hakkında bilgi.</span>
-            </span>
-            <span class="hub-action">
-              <span class="lang-en">Read policy</span>
-              <span class="lang-tr">Politikayı oku</span>
-            </span>
+          <a class="bezel-outer spotlight-card hub-card" href="/privacy/">
+            <div class="bezel-inner">
+              <strong><span class="lang-en">Privacy Policy</span><span class="lang-tr">Gizlilik Politikası</span></strong>
+              <p><span class="lang-en">How local game saves, device backups, AdMob ads, UMP consent, ATT, and store purchases are handled.</span><span class="lang-tr">Yerel kayıt, cihaz yedeklemesi, AdMob reklamları, onay tercihleri, ATT ve satın alımlar hakkında bilgi.</span></p>
+              <span class="hub-action"><span class="lang-en">Read policy</span><span class="lang-tr">Politikayı oku</span> <span aria-hidden="true">&#8599;</span></span>
+            </div>
           </a>
 
-          <a class="hub-link" href="/terms/">
-            <strong>
-              <span class="lang-en">Terms of Service</span>
-              <span class="lang-tr">Kullanım Koşulları</span>
-            </strong>
-            <span>
-              <span class="lang-en">Rules covering virtual items, Moonstones, purchases, refunds, and fair play.</span>
-              <span class="lang-tr">Sanal öğeler, Ay Taşı, satın alma, iade ve adil oyun kuralları.</span>
-            </span>
-            <span class="hub-action">
-              <span class="lang-en">Read terms</span>
-              <span class="lang-tr">Koşulları oku</span>
-            </span>
+          <a class="bezel-outer spotlight-card hub-card" href="/terms/">
+            <div class="bezel-inner">
+              <strong><span class="lang-en">Terms of Service</span><span class="lang-tr">Kullanım Koşulları</span></strong>
+              <p><span class="lang-en">Rules covering virtual items, Moonstones, purchases, refunds, fair play, and governing law.</span><span class="lang-tr">Sanal öğeler, Ay Taşı, satın alma, iade, adil oyun ve uygulanacak hukuk kuralları.</span></p>
+              <span class="hub-action"><span class="lang-en">Read terms</span><span class="lang-tr">Koşulları oku</span> <span aria-hidden="true">&#8599;</span></span>
+            </div>
           </a>
 
-          <a class="hub-link" href="/support/">
-            <strong>
-              <span class="lang-en">Help &amp; FAQ</span>
-              <span class="lang-tr">Yardım ve SSS</span>
-            </strong>
-            <span>
-              <span class="lang-en">Restore purchases, manage ad preferences, or reach support@remdefence.com.</span>
-              <span class="lang-tr">Satın alımları geri yükle, reklam tercihlerini yönet veya bize ulaş.</span>
-            </span>
-            <span class="hub-action">
-              <span class="lang-en">Open support</span>
-              <span class="lang-tr">Desteğe git</span>
-            </span>
+          <a class="bezel-outer spotlight-card hub-card" href="/support/">
+            <div class="bezel-inner">
+              <strong><span class="lang-en">Help &amp; FAQ</span><span class="lang-tr">Yardım ve SSS</span></strong>
+              <p><span class="lang-en">Restore purchases, manage ad preferences, or reach support@remdefence.com directly.</span><span class="lang-tr">Satın alımları geri yükle, reklam tercihlerini yönet veya bize doğrudan ulaş.</span></p>
+              <span class="hub-action"><span class="lang-en">Open support</span><span class="lang-tr">Desteğe git</span> <span aria-hidden="true">&#8599;</span></span>
+            </div>
           </a>
         </div>
       </div>
@@ -285,18 +412,9 @@
     <div class="container footer-inner">
       <span>&copy; 2026 Ibrahim Tok &middot; REM Defence</span>
       <div class="footer-links">
-        <a href="/privacy/">
-          <span class="lang-en">Privacy</span>
-          <span class="lang-tr">Gizlilik</span>
-        </a>
-        <a href="/terms/">
-          <span class="lang-en">Terms</span>
-          <span class="lang-tr">Koşullar</span>
-        </a>
-        <a href="/support/">
-          <span class="lang-en">Support</span>
-          <span class="lang-tr">Destek</span>
-        </a>
+        <a href="/privacy/"><span class="lang-en">Privacy</span><span class="lang-tr">Gizlilik</span></a>
+        <a href="/terms/"><span class="lang-en">Terms</span><span class="lang-tr">Koşullar</span></a>
+        <a href="/support/"><span class="lang-en">Support</span><span class="lang-tr">Destek</span></a>
         <a href="mailto:support@remdefence.com">support@remdefence.com</a>
       </div>
     </div>
