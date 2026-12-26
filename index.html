@@ -31,6 +31,10 @@
         <span>REM Defence</span>
       </a>
       <nav class="nav-links" aria-label="Primary">
+        <a href="#reels">
+          <span class="lang-en">Gameplay</span>
+          <span class="lang-tr">Oynanış</span>
+        </a>
         <a href="#systems">
           <span class="lang-en">Systems</span>
           <span class="lang-tr">Mekanik</span>
@@ -65,6 +69,10 @@
   <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
     <button class="mobile-drawer-close" type="button" data-menu-close aria-label="Close">&times;</button>
     <nav aria-label="Mobile navigation">
+      <a href="#reels">
+        <span class="lang-en">Gameplay</span>
+        <span class="lang-tr">Oynanış</span>
+      </a>
       <a href="#systems">
         <span class="lang-en">Systems</span>
         <span class="lang-tr">Mekanik</span>
@@ -95,34 +103,173 @@
       </div>
       <div class="container hero-grid">
         <div>
-          <p class="eyebrow-pill">iOS &amp; Android</p>
+          <p class="eyebrow-pill">
+            <span class="lang-en">iOS &amp; Android &middot; Coming Soon</span>
+            <span class="lang-tr">iOS &amp; Android &middot; Çok Yakında</span>
+          </p>
           <h1 class="hero-title">
-            <span class="lang-en">Defend the dream before the pulse breaks.</span>
-            <span class="lang-tr">Nabız kırılmadan rüyanı koru.</span>
+            <span class="lang-en">Keep the pulse calm. Or wake to a nightmare.</span>
+            <span class="lang-tr">Nabzını tut. Kâbusu durdur.</span>
           </h1>
           <p class="hero-lead">
-            <span class="lang-en">Guide the Dream Keeper across 100 nocturnal stages, carry and merge towers live, and hold back rising nightmares.</span>
-            <span class="lang-tr">Uyku Bekçisi ile 100 geceyi savun, kuleleri canlı taşıyıp birleştir ve yükselen kabusları durdur.</span>
+            <span class="lang-en">Carry towers mid-wave, merge matching tiers live, and hold 100 nocturnal stages across 10 handcrafted dream realms.</span>
+            <span class="lang-tr">Dalga ortasında kule taşı, eş kuleleri canlı birleştir; 10 el yapımı rüya diyarında 100 geceyi uyanmadan savun.</span>
           </p>
           <div class="cta-row">
-            <a class="btn btn-primary" href="#arsenal">
-              <span class="lang-en">Explore the Arsenal</span>
-              <span class="lang-tr">Kuleleri İncele</span>
-              <span class="btn-icon" aria-hidden="true">&#8599;</span>
+            <a class="btn btn-primary" href="#reels">
+              <span class="lang-en">Watch Live Gameplay</span>
+              <span class="lang-tr">Canlı Oynanışı İzle</span>
+              <span class="btn-icon" aria-hidden="true">&#9654;</span>
             </a>
-            <a class="btn btn-secondary" href="/support/">
-              <span class="lang-en">Player Support</span>
-              <span class="lang-tr">Oyuncu Desteği</span>
+            <a class="btn btn-secondary" href="#arsenal">
+              <span class="lang-en">Explore 21 Towers</span>
+              <span class="lang-tr">21 Kuleyi İncele</span>
             </a>
+          </div>
+
+          <div class="hero-proof" aria-label="Game highlights">
+            <div class="proof-item">
+              <strong class="tabular">100</strong>
+              <span><span class="lang-en">Nights</span><span class="lang-tr">Gece</span></span>
+            </div>
+            <div class="proof-item">
+              <strong class="tabular">21</strong>
+              <span><span class="lang-en">Towers</span><span class="lang-tr">Kule</span></span>
+            </div>
+            <div class="proof-item">
+              <strong class="tabular">10</strong>
+              <span><span class="lang-en">Realms</span><span class="lang-tr">Diyar</span></span>
+            </div>
+            <div class="proof-item">
+              <strong><span class="lang-en">Offline</span><span class="lang-tr">Çevrimdışı</span></strong>
+              <span>+ Game Center</span>
+            </div>
+          </div>
+
+          <div class="store-status-row" aria-label="Store rollout status">
+            <span class="store-status-badge">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span class="lang-en">App Store &middot; TestFlight Ready</span>
+              <span class="lang-tr">App Store &middot; TestFlight Hazır</span>
+            </span>
+            <span class="store-status-badge">
+              <span class="status-dot status-dot-mint" aria-hidden="true"></span>
+              <span class="lang-en">Google Play &middot; Closed Test Active</span>
+              <span class="lang-tr">Google Play &middot; Kapalı Test Aktif</span>
+            </span>
           </div>
         </div>
 
         <div class="hero-stage">
           <img class="hero-cutout hero-cutout-spire" src="/assets/img/portraits/astral-spire.png" alt="Astral Spire 3D tower model" width="420" height="420" loading="eager">
           <div class="hero-phone">
-            <img src="/assets/img/hero-night.jpg" alt="REM Defence night stage showing the floating island sanctuary, glowing portal, and dream towers" width="590" height="1280" loading="eager">
+            <span class="video-live-badge" aria-hidden="true">
+              <span class="live-dot"></span>
+              <span class="lang-en">LIVE</span>
+              <span class="lang-tr">CANLI</span>
+            </span>
+            <video id="hero-video" class="phone-video js-auto-reel" autoplay loop muted playsinline preload="metadata" poster="/assets/media/poster-hero.jpg" width="480" height="868" aria-label="Live REM Defence gameplay reel showing boss combat, crits, and twin waterfalls">
+              <source src="/assets/media/hero-loop.mp4" type="video/mp4">
+            </video>
+            <button class="video-toggle-btn" type="button" data-video-toggle="hero-video" aria-pressed="false" aria-label="Pause gameplay video">
+              <span class="vt-pause" aria-hidden="true">&#10074;&#10074;</span>
+              <span class="vt-play" aria-hidden="true">&#9654;</span>
+            </button>
           </div>
           <img class="hero-cutout hero-cutout-guardian" src="/assets/img/portraits/guardian.png" alt="Dream Keeper 3D character model holding a brass lantern" width="420" height="420" loading="eager">
+        </div>
+      </div>
+    </section>
+
+    <section class="section reels-section" id="reels">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow-pill">
+            <span class="lang-en">Real iPhone Gameplay</span>
+            <span class="lang-tr">Gerçek Oynanış</span>
+          </p>
+          <h2 class="section-title">
+            <span class="lang-en">Feel the rush in 7 seconds.</span>
+            <span class="lang-tr">7 saniyede oyunun ritmini hisset.</span>
+          </h2>
+          <p class="section-lead">
+            <span class="lang-en">No pre-rendered fakes. Watch how fast a calm lane turns into a boss scramble.</span>
+            <span class="lang-tr">Sahte sinematik yok. Sakin bir şeridin saniyeler içinde patron savaşına dönüşümünü izle.</span>
+          </p>
+        </div>
+
+        <div class="reels-grid">
+          <article class="bezel-outer spotlight-card reel-card reveal">
+            <div class="bezel-inner reel-card-inner">
+              <div class="reel-phone">
+                <video id="reel-merge-video" class="phone-video js-auto-reel" loop muted playsinline preload="metadata" poster="/assets/media/poster-merge.jpg" width="480" height="1040" aria-label="Gameplay clip showing live tower carrying and merging during a boss wave">
+                  <source src="/assets/media/reel-merge.mp4" type="video/mp4">
+                </video>
+                <button class="video-toggle-btn" type="button" data-video-toggle="reel-merge-video" aria-pressed="false" aria-label="Pause merge clip">
+                  <span class="vt-pause" aria-hidden="true">&#10074;&#10074;</span>
+                  <span class="vt-play" aria-hidden="true">&#9654;</span>
+                </button>
+              </div>
+              <div class="reel-meta">
+                <h3>
+                  <span class="lang-en">Carry &amp; Merge Live</span>
+                  <span class="lang-tr">Taşı, Birleştir, Çevir</span>
+                </h3>
+                <p>
+                  <span class="lang-en">Sprint across the island mid-wave and fuse matching towers right where the frontline cracks.</span>
+                  <span class="lang-tr">Sadece koyup izleme. Hat çatladığı an adayı geç, kuleyi dalga ortasında birleştir.</span>
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="bezel-outer spotlight-card reel-card reel-offset reveal">
+            <div class="bezel-inner reel-card-inner">
+              <div class="reel-phone">
+                <video id="reel-boss-video" class="phone-video js-auto-reel" loop muted playsinline preload="metadata" poster="/assets/media/poster-boss.jpg" width="480" height="1040" aria-label="Gameplay clip showing Shadow Tide boss wave and critical strikes">
+                  <source src="/assets/media/reel-boss.mp4" type="video/mp4">
+                </video>
+                <button class="video-toggle-btn" type="button" data-video-toggle="reel-boss-video" aria-pressed="false" aria-label="Pause boss clip">
+                  <span class="vt-pause" aria-hidden="true">&#10074;&#10074;</span>
+                  <span class="vt-play" aria-hidden="true">&#9654;</span>
+                </button>
+              </div>
+              <div class="reel-meta">
+                <h3>
+                  <span class="lang-en">Beat the Pulse</span>
+                  <span class="lang-tr">Nabız 138'de Kalkan Aç</span>
+                </h3>
+                <p>
+                  <span class="lang-en">Heavy artillery spikes your BPM. Time Dream Keeper skills before the boss shatters your sleep.</span>
+                  <span class="lang-tr">Ağır kuleler nabzını fırlatır. Patron uykunu kırmadan Bekçi yeteneklerini ve sessiz sinerjileri zamanla.</span>
+                </p>
+              </div>
+            </div>
+          </article>
+
+          <article class="bezel-outer spotlight-card reel-card reveal">
+            <div class="bezel-inner reel-card-inner">
+              <div class="reel-phone">
+                <video id="reel-alchemy-video" class="phone-video js-auto-reel" loop muted playsinline preload="metadata" poster="/assets/media/poster-alchemy.jpg" width="480" height="1040" aria-label="Gameplay clip showing Alchemy Altar stone fusion and socket upgrades">
+                  <source src="/assets/media/reel-alchemy.mp4" type="video/mp4">
+                </video>
+                <button class="video-toggle-btn" type="button" data-video-toggle="reel-alchemy-video" aria-pressed="false" aria-label="Pause alchemy clip">
+                  <span class="vt-pause" aria-hidden="true">&#10074;&#10074;</span>
+                  <span class="vt-play" aria-hidden="true">&#9654;</span>
+                </button>
+              </div>
+              <div class="reel-meta">
+                <h3>
+                  <span class="lang-en">Forge Alchemy Builds</span>
+                  <span class="lang-tr">Simyada Taş Kaynaştır</span>
+                </h3>
+                <p>
+                  <span class="lang-en">Fuse 3 stones to climb rarities, unlock 3 tower sockets via Mastery, and push Endless Lucid waves.</span>
+                  <span class="lang-tr">3 taşı kaynaştırıp nadirliği yükselt, Ustalıkla 3 yuva aç ve Sonsuz Lüsid dalgalarında rekor kır.</span>
+                </p>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
     </section>
@@ -206,12 +353,12 @@
       <div class="container">
         <div class="section-header reveal">
           <h2 class="section-title">
-            <span class="lang-en">17 handcrafted towers and nightmare bosses.</span>
-            <span class="lang-tr">17 özel kule ve kabus patronları.</span>
+            <span class="lang-en">21 handcrafted towers and nightmare bosses.</span>
+            <span class="lang-tr">21 özel kule ve kâbus patronları.</span>
           </h2>
           <p class="section-lead">
-            <span class="lang-en">Carry towers across the island with your Dream Keeper, merge matching tiers live, and socket runes from the Workshop.</span>
-            <span class="lang-tr">Uyku Bekçisi ile kuleleri ada boyunca taşı, eş kuleleri canlı birleştir ve Atölye rünleriyle güçlendir.</span>
+            <span class="lang-en">Carry towers across the island with your Dream Keeper, merge matching tiers live, and socket alchemy stones from the Workshop.</span>
+            <span class="lang-tr">Uyku Bekçisi ile kuleleri ada boyunca taşı, eş kuleleri canlı birleştir ve Atölye'deki kule taşlarıyla güçlendir.</span>
           </p>
         </div>
 
@@ -223,7 +370,7 @@
             </button>
             <button class="seg-btn" type="button" role="tab" aria-selected="false" data-codex-group="bosses">
               <span class="lang-en">Nightmare Bosses (4)</span>
-              <span class="lang-tr">Kabus Patronları (4)</span>
+              <span class="lang-tr">Kâbus Patronları (4)</span>
             </button>
           </div>
         </div>
@@ -339,10 +486,26 @@
 
             <button class="realm-btn" type="button" role="tab" aria-selected="false" data-realm="workshop">
               <div>
-                <strong><span class="lang-en">Workshop &amp; Alchemy</span><span class="lang-tr">Atölye ve Simya</span></strong>
-                <span><span class="lang-en">Equip your deck, fuse tower runes, and unlock sanctuary skins.</span><span class="lang-tr">Desteni kur, kule rünlerini birleştir ve ada temalarını aç.</span></span>
+                <strong><span class="lang-en">Workshop &amp; Loadout</span><span class="lang-tr">Atölye ve Deste</span></strong>
+                <span><span class="lang-en">Swap all 5 deck slots freely, boost tower Mastery, and unlock sanctuary skins.</span><span class="lang-tr">5 deste yuvasını özgürce değiştir, kule ustalığını artır ve ada temalarını aç.</span></span>
               </div>
               <span class="realm-meta">Meta</span>
+            </button>
+
+            <button class="realm-btn" type="button" role="tab" aria-selected="false" data-realm="alchemy">
+              <div>
+                <strong><span class="lang-en">Alchemy Altar</span><span class="lang-tr">Simya Sunağı</span></strong>
+                <span><span class="lang-en">Fuse 3 alchemy stones into rarer tiers, infuse powers, and fill up to 3 sockets.</span><span class="lang-tr">3 kule taşını kaynaştır, özel güç ekle ve kule başına 3 yuvayı doldur.</span></span>
+              </div>
+              <span class="realm-meta">Fusion</span>
+            </button>
+
+            <button class="realm-btn" type="button" role="tab" aria-selected="false" data-realm="weekly">
+              <div>
+                <strong><span class="lang-en">Weekly Challenges</span><span class="lang-tr">Haftalık Meydan Okuma</span></strong>
+                <span><span class="lang-en">Fresh mutators every Monday with Moonstone, Essence, and crown rewards.</span><span class="lang-tr">Her pazartesi yeni kurallar; Ay Taşı, Öz ve taç ödüllü özel koşular.</span></span>
+              </div>
+              <span class="realm-meta tabular">7d</span>
             </button>
 
             <button class="realm-btn" type="button" role="tab" aria-selected="false" data-realm="dawn">
@@ -368,7 +531,10 @@
     <section class="section" id="compliance">
       <div class="container">
         <div class="section-header reveal">
-          <p class="eyebrow-pill">Store &amp; Legal</p>
+          <p class="eyebrow-pill">
+            <span class="lang-en">Store &amp; Legal</span>
+            <span class="lang-tr">Mağaza ve Yasal</span>
+          </p>
           <h2 class="section-title">
             <span class="lang-en">Transparent policies and direct player help.</span>
             <span class="lang-tr">Şeffaf politikalar ve doğrudan destek.</span>

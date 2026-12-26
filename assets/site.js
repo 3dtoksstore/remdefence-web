@@ -47,8 +47,8 @@
       lv2: "52%",
       enName: "Lucid REM",
       trName: "Lüsid REM",
-      enDesc: "Maximum risk and Dust payout. Unlocks peak Lv2 summon odds and lets the mythic Astral Spire dominate.",
-      trDesc: "Maksimum risk ve Rüya Tozu kazancı. En yüksek Sv2 çağırma şansını açar ve Astral Kuleyi öne çıkarır."
+      enDesc: "Maximum risk and Dust payout with peak Lv2 summon odds. Push into Endless Lucid Mode to deploy the 5 exclusive Lucid towers.",
+      trDesc: "Maksimum risk, Rüya Tozu kazancı ve en yüksek Sv2 çağırma şansı. 5 özel Lüsid kuleyi ise Sonsuz Lüsid Modda açarsın."
     }
   };
 
@@ -210,8 +210,8 @@
       trTag: "Diyar Patronu",
       enName: "Eclipse Titan",
       trName: "Tutulma Devi",
-      enDesc: "Endgame colossus built to test multi-slot rune builds and active Keeper relocation.",
-      trDesc: "Çok yuvalı rün dizilimlerini ve aktif Bekçi hareketini sınayan dev patron.",
+      enDesc: "Endgame colossus built to test multi-socket alchemy stone builds and active Keeper relocation.",
+      trDesc: "Çok yuvalı kule taşı dizilimlerini ve aktif Bekçi hareketini sınayan dev patron.",
       stats: [
         { en: "Base HP", tr: "Temel Can", v: "2,340" },
         { en: "Pulse", tr: "Nabız Dalgası", v: "+5.5" },
@@ -250,7 +250,15 @@
     },
     workshop: {
       img: "/assets/img/workshop.jpg",
-      alt: "REM Defence Workshop screen displaying the Astral Spire and tower deck loadout"
+      alt: "REM Defence Workshop screen displaying the Astral Spire and 5-slot tower deck loadout"
+    },
+    alchemy: {
+      img: "/assets/img/alchemy-altar.jpg",
+      alt: "REM Defence Alchemy Altar screen fusing three alchemy stones into a higher rarity"
+    },
+    weekly: {
+      img: "/assets/img/weekly-challenge.jpg",
+      alt: "REM Defence Weekly Challenge card with rotating mutators and Moonstone rewards"
     },
     dawn: {
       img: "/assets/img/realm-dawn.jpg",
@@ -362,6 +370,11 @@
     }
     renderStage();
     renderCodex(false);
+    var vBtns = document.querySelectorAll("[data-video-toggle]");
+    for (var vi = 0; vi < vBtns.length; vi++) {
+      var vEl = document.getElementById(vBtns[vi].getAttribute("data-video-toggle"));
+      if (vEl) syncToggleBtn(vEl, vEl.paused);
+    }
   }
 
   function detectInitialLang() {
@@ -516,6 +529,71 @@
     );
     for (var k = 0; k < reveals.length; k++) {
       observer.observe(reveals[k]);
+    }
+  }
+
+  // Gameplay reel autoplay observer & accessible play/pause toggles
+  var reels = document.querySelectorAll(".js-auto-reel");
+  var toggleBtns = document.querySelectorAll("[data-video-toggle]");
+
+  function syncToggleBtn(videoEl, paused) {
+    if (!videoEl || !videoEl.id) return;
+    var btn = document.querySelector('[data-video-toggle="' + videoEl.id + '"]');
+    if (!btn) return;
+    btn.classList.toggle("is-paused", paused);
+    btn.setAttribute("aria-pressed", paused ? "true" : "false");
+    btn.setAttribute(
+      "aria-label",
+      currentLang === "tr"
+        ? (paused ? "Videoyu oynat" : "Videoyu duraklat")
+        : (paused ? "Play video" : "Pause video")
+    );
+  }
+
+  for (var tb = 0; tb < toggleBtns.length; tb++) {
+    toggleBtns[tb].addEventListener("click", function () {
+      var targetId = this.getAttribute("data-video-toggle");
+      var video = document.getElementById(targetId);
+      if (!video) return;
+      if (video.paused) {
+        video.setAttribute("data-user-paused", "false");
+        var p = video.play();
+        if (p && p.catch) p.catch(function () {});
+        syncToggleBtn(video, false);
+      } else {
+        video.setAttribute("data-user-paused", "true");
+        video.pause();
+        syncToggleBtn(video, true);
+      }
+    });
+  }
+
+  if (reduceMotion) {
+    for (var rm = 0; rm < reels.length; rm++) {
+      reels[rm].removeAttribute("autoplay");
+      reels[rm].pause();
+      syncToggleBtn(reels[rm], true);
+    }
+  } else if ("IntersectionObserver" in window && reels.length > 0) {
+    var videoObserver = new IntersectionObserver(
+      function (entries) {
+        for (var vi = 0; vi < entries.length; vi++) {
+          var v = entries[vi].target;
+          if (entries[vi].isIntersecting) {
+            if (v.getAttribute("data-user-paused") !== "true") {
+              var pr = v.play();
+              if (pr && pr.catch) pr.catch(function () {});
+              syncToggleBtn(v, false);
+            }
+          } else {
+            v.pause();
+          }
+        }
+      },
+      { threshold: 0.35 }
+    );
+    for (var rv = 0; rv < reels.length; rv++) {
+      videoObserver.observe(reels[rv]);
     }
   }
 })();

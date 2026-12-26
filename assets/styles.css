@@ -383,10 +383,11 @@ html[data-lang="tr"] .lang-en {
   transform: translateY(0);
 }
 
-.mobile-drawer.is-open a:nth-child(2) { transition-delay: 0.06s; }
-.mobile-drawer.is-open a:nth-child(3) { transition-delay: 0.12s; }
-.mobile-drawer.is-open a:nth-child(4) { transition-delay: 0.18s; }
-.mobile-drawer.is-open a:nth-child(5) { transition-delay: 0.24s; }
+.mobile-drawer.is-open a:nth-child(2) { transition-delay: 0.05s; }
+.mobile-drawer.is-open a:nth-child(3) { transition-delay: 0.10s; }
+.mobile-drawer.is-open a:nth-child(4) { transition-delay: 0.15s; }
+.mobile-drawer.is-open a:nth-child(5) { transition-delay: 0.20s; }
+.mobile-drawer.is-open a:nth-child(6) { transition-delay: 0.25s; }
 
 .mobile-drawer a:hover {
   color: var(--accent);
@@ -602,7 +603,7 @@ html[data-lang="tr"] .lang-en {
 
 .hero-phone {
   width: 100%;
-  max-width: 300px;
+  max-width: 280px;
   padding: 8px;
   border-radius: 36px;
   background: rgba(255, 255, 255, 0.055);
@@ -614,12 +615,212 @@ html[data-lang="tr"] .lang-en {
   z-index: 2;
 }
 
-.hero-phone img {
+.hero-phone img,
+.phone-video {
   width: 100%;
+  height: auto;
+  display: block;
   border-radius: 28px;
   aspect-ratio: 9 / 19.5;
   object-fit: cover;
   object-position: center top;
+  background: #080C18;
+}
+
+.hero-phone .phone-video {
+  aspect-ratio: 480 / 868;
+}
+
+.video-live-badge {
+  position: absolute;
+  top: -12px;
+  left: 20px;
+  z-index: 4;
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  padding: 5px 12px;
+  border-radius: var(--radius-pill);
+  background: rgba(6, 10, 22, 0.92);
+  border: 1px solid rgba(108, 228, 216, 0.35);
+  color: var(--text);
+  font-size: 0.68rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  box-shadow: 0 8px 20px rgba(3, 6, 18, 0.55);
+  pointer-events: none;
+}
+
+.live-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #6CE4D8;
+  box-shadow: 0 0 10px rgba(108, 228, 216, 0.9);
+  animation: livePulse 1.8s ease-in-out infinite;
+}
+
+@keyframes livePulse {
+  0%, 100% { opacity: 1; transform: scale(1); }
+  50% { opacity: 0.45; transform: scale(0.82); }
+}
+
+.video-toggle-btn {
+  position: absolute;
+  right: 18px;
+  bottom: 18px;
+  z-index: 4;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  background: rgba(6, 10, 22, 0.78);
+  color: var(--text);
+  font-size: 0.72rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.25s var(--ease-fluid), border-color 0.25s var(--ease-fluid), transform 0.2s var(--ease-fluid);
+}
+
+.video-toggle-btn:hover {
+  background: rgba(242, 201, 107, 0.92);
+  border-color: var(--accent);
+  color: var(--accent-ink);
+  transform: scale(1.06);
+}
+
+.video-toggle-btn .vt-play {
+  display: none;
+  margin-left: 2px;
+}
+
+.video-toggle-btn.is-paused .vt-pause {
+  display: none;
+}
+
+.video-toggle-btn.is-paused .vt-play {
+  display: inline;
+}
+
+/* Hero proof metrics strip & store rollout status */
+.hero-proof {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, max-content));
+  gap: 24px 32px;
+  margin: 34px 0 22px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(255, 255, 255, 0.10);
+}
+
+.proof-item strong {
+  display: block;
+  font-size: 1.35rem;
+  font-weight: 600;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+  color: var(--text);
+}
+
+.proof-item > span {
+  display: block;
+  margin-top: 4px;
+  font-size: 0.8rem;
+  font-weight: 400;
+  color: var(--text-secondary);
+}
+
+.store-status-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.store-status-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 14px;
+  border-radius: var(--radius-pill);
+  background: rgba(255, 255, 255, 0.045);
+  border: 1px solid var(--hairline);
+  color: var(--text-secondary);
+  font-size: 0.8rem;
+  font-weight: 500;
+}
+
+.status-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--accent);
+}
+
+.status-dot-mint {
+  background: #6CE4D8;
+}
+
+/* ================================================================
+   SECTION 1B: LIVE GAMEPLAY REELS SHOWCASE
+   ================================================================ */
+.reels-section {
+  background:
+    radial-gradient(ellipse 68% 42% at 50% 0%, rgba(242, 201, 107, 0.07), transparent 65%);
+}
+
+.reels-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+  align-items: start;
+}
+
+.reel-card-inner {
+  padding: 18px 18px 26px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.reel-offset {
+  transform: translateY(28px);
+}
+
+.reel-phone {
+  position: relative;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 1px solid var(--hairline);
+  background: #080C18;
+}
+
+.reel-phone .phone-video {
+  width: 100%;
+  height: auto;
+  border-radius: 20px;
+  aspect-ratio: 480 / 1040;
+  object-fit: contain;
+}
+
+.reel-meta {
+  padding: 0 6px;
+}
+
+.reel-meta h3 {
+  margin: 0 0 8px;
+  font-size: 1.24rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: var(--text);
+}
+
+.reel-meta p {
+  margin: 0;
+  font-size: 0.94rem;
+  font-weight: 300;
+  line-height: 1.56;
+  color: var(--text-secondary);
 }
 
 .hero-cutout {
@@ -1369,7 +1570,8 @@ html.js-reveal .reveal.is-visible {
     scroll-behavior: auto;
   }
   .hero-cutout-guardian,
-  .hero-cutout-spire {
+  .hero-cutout-spire,
+  .live-dot {
     animation: none;
   }
   html.js-reveal .reveal {
@@ -1413,6 +1615,12 @@ html.js-reveal .reveal.is-visible {
   .codex-grid {
     grid-template-columns: repeat(4, minmax(0, 1fr));
   }
+  .reels-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .reel-offset {
+    transform: none;
+  }
   .hub-grid {
     grid-template-columns: 1fr;
   }
@@ -1441,6 +1649,17 @@ html.js-reveal .reveal.is-visible {
   }
   .hero-phone {
     max-width: 280px;
+  }
+  .hero-backdrop::after {
+    background:
+      linear-gradient(180deg, rgba(6, 10, 22, 0.78) 0%, rgba(6, 10, 22, 0.68) 45%, rgba(6, 10, 22, 0.90) 84%, #060A16 100%);
+  }
+  .hero-proof {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 24px;
+  }
+  .reels-grid {
+    grid-template-columns: 1fr;
   }
   .stage-panel,
   .specimen-inner {
