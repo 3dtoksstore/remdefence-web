@@ -1,4 +1,2 @@
 # REM Defence (remdefence.com) app-ads.txt
-# Replace the commented line below with your live Google AdMob publisher entry
-# once your AdMob account is approved, then commit and redeploy:
-# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
+google.com, pub-8409692230115773, DIRECT, f08c47fec0942fa0
