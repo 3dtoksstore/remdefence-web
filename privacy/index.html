@@ -68,8 +68,8 @@
           <span class="lang-tr">Gizlilik Politikası</span>
         </h1>
         <p class="page-meta">
-          <span class="lang-en">Last updated: December 26, 2026 &middot; Application: REM Defence (<code>com.remdefence.game</code>)</span>
-          <span class="lang-tr">Son güncelleme: 26 Aralık 2026 &middot; Uygulama: REM Defence (<code>com.remdefence.game</code>)</span>
+          <span class="lang-en">Last updated: December 29, 2026 &middot; Application: REM Defence (<code>com.remdefence.game</code>)</span>
+          <span class="lang-tr">Son güncelleme: 29 Aralık 2026 &middot; Uygulama: REM Defence (<code>com.remdefence.game</code>)</span>
         </p>
       </div>
     </section>
@@ -86,7 +86,7 @@
         <p>REM Defence is a mobile tower defense game published by Ibrahim Tok. This policy explains what information is processed when you play the app on iOS or Android, why it is processed, and how you can exercise your privacy rights.</p>
 
         <h2>2. Data Stored on Your Device</h2>
-        <p>REM Defence does not require account registration and does not operate a player profile server. Your game progress, unlocked nights, towers, tower stones, settings, language preference, and processed store transaction IDs are stored locally on your device. Uninstalling the app deletes the copy on your device. If device backup is enabled (iCloud on iOS, Google Backup on Android), your operating system may keep a copy in your personal backup and restore it on a new device.</p>
+        <p>REM Defence does not require account registration and does not operate a player profile server. Your game progress, unlocked nights, towers, tower stones, settings, language preference, and processed store transaction IDs are stored locally on your device. If you voluntarily use the Invite Friends / Referral Code feature, an anonymous random install token (stored only as a SHA-256 hash on the server) and referral code status are processed as described in Section 5. Uninstalling the app deletes the copy on your device. If device backup is enabled (iOS iCloud, Android Google Backup), your operating system may keep a copy in your personal backup and restore it on a new device.</p>
 
         <h2>3. Advertising (Google AdMob) and Consent</h2>
         <p>REM Defence offers optional rewarded video ads through Google AdMob (Google LLC). Depending on your region and consent choices, AdMob may collect device identifiers (such as the Google Advertising ID or Apple IDFA if authorized), approximate IP-based location, diagnostics, and ad interaction metrics to serve ads, prevent fraud, and limit frequency.</p>
@@ -106,8 +106,9 @@
         </ul>
         <p>Review platform payment privacy notices at <a href="https://www.apple.com/legal/privacy/" rel="noopener noreferrer">apple.com/legal/privacy</a> and <a href="https://policies.google.com/privacy" rel="noopener noreferrer">policies.google.com/privacy</a>.</p>
 
-        <h2>5. Lightweight Server-Time Check</h2>
+        <h2>5. Server-Time Check &amp; Optional Invite Codes</h2>
         <p>To prevent clock-tampering on timed workshop queues and daily rewards, the app may perform a minimal HTTPS request to read the standard HTTP <code>Date</code> response header from Google's connectivity endpoint (<code>https://www.google.com/generate_204</code>). No game save or personal profile data is sent with this request. As with any standard web request, Google receives your IP address and standard HTTP request headers.</p>
+        <p><strong>Optional Invite Friends / Referral Codes:</strong> When you open or use the Invite Friends card, the app sends a randomly generated anonymous install token (hashed with SHA-256 on our server; never your name, email, phone number, or advertising ID), the entered invite code, and your cleared-night count to our Cloudflare Workers + D1 API solely to generate invite codes, verify Night 3 eligibility, deliver in-game rewards, and prevent self-referrals or duplicate claims. A temporary SHA-256 hash of your IP address may be used briefly for rate limiting.</p>
 
         <h2>6. Children's Privacy</h2>
         <p>REM Defence is not directed specifically to children under 13 (or the applicable age of digital consent in your country). We do not knowingly collect personal information from children. If you believe a child has submitted personal data to us, contact <a href="mailto:support@remdefence.com">support@remdefence.com</a> so we can assist promptly.</p>
@@ -119,10 +120,10 @@
         <p>Where GDPR, UK GDPR, or Turkish Law No. 6698 (KVKK) applies, processing relies on the following legal bases:</p>
         <ul>
           <li><strong>Personalized advertising:</strong> on iOS only if you allow tracking via ATT; in the EEA, UK and Switzerland only with your consent via the UMP form. On Android in other regions (including Türkiye), Google may personalize ads using your Android advertising ID; you can turn this off anytime by deleting your advertising ID in your device's Ads settings.</li>
-          <li><strong>Non-personalized ad delivery, fraud prevention, and server-time check:</strong> legitimate interest in keeping the game secure, fair, and sustainable.</li>
+          <li><strong>Non-personalized ad delivery, fraud prevention, server-time check, and invite-code verification:</strong> legitimate interest in keeping the game secure, fair, and sustainable.</li>
           <li><strong>In-app purchases and entitlement restoration:</strong> performance of a contract to deliver items you buy.</li>
         </ul>
-        <p><strong>International transfers:</strong> Google LLC (AdMob, UMP, Google Play, and <code>google.com</code>) and Apple Inc. (App Store / StoreKit) are based in the United States and may process technical or transaction data outside your country under their published legal transfer safeguards.</p>
+        <p><strong>International transfers:</strong> Google LLC (AdMob, UMP, Google Play, and <code>google.com</code>), Apple Inc. (App Store / StoreKit), and Cloudflare, Inc. (Cloudflare Workers / D1 for optional invite codes) are based in the United States and may process technical or transaction data outside your country under their published legal transfer safeguards.</p>
         <p><strong>Your rights (GDPR, UK GDPR, CCPA, and KVKK):</strong> Depending on your location, you have the right to request access, correction, erasure, restriction of processing, data portability (where applicable), objection to processing, withdrawal of consent at any time (without affecting prior lawful processing), and non-discrimination. You may also lodge a complaint with your local supervisory authority (for example, the Turkish Personal Data Protection Authority, <em>Kişisel Verileri Koruma Kurumu</em>, in Türkiye, or your local EU/EEA/UK data protection authority).</p>
         <p><strong>How to submit a request:</strong> Email <a href="mailto:support@remdefence.com">support@remdefence.com</a>. We respond free of charge as soon as possible and within 30 days at the latest (unless a statutory fee applies under applicable law).</p>
 
@@ -141,7 +142,7 @@
         <p>REM Defence, İbrahim Tok tarafından yayınlanan bir mobil kule savunma oyunudur. Bu politika, iOS ve Android cihazlarda hangi verilerin işlendiğini, neden işlendiğini ve gizlilik haklarınızı nasıl kullanabileceğinizi açıklar.</p>
 
         <h2>2. Cihazınızda Tutulan Veriler</h2>
-        <p>REM Defence hesap açılmasını gerektirmez ve oyuncu profil sunucusu tutmaz. Oyun ilerlemeniz, açık geceler, kuleler, kule taşları, ayarlar, dil tercihiniz ve işlenen mağaza sipariş kimlikleri yalnızca cihazınızda yerel olarak saklanır. Uygulamayı sildiğinizde cihazdaki kopya silinir. Cihaz yedeklemesi açıksa (iOS'ta iCloud, Android'de Google yedeği) işletim sisteminiz bir kopyayı kişisel yedeğinizde tutabilir ve yeni cihaza geri yükleyebilir.</p>
+        <p>REM Defence hesap açılmasını gerektirmez ve oyuncu profil sunucusu tutmaz. Oyun ilerlemeniz, açık geceler, kuleler, kule taşları, ayarlar, dil tercihiniz ve işlenen mağaza sipariş kimlikleri yalnızca cihazınızda yerel olarak saklanır. İsteğe bağlı Arkadaşını Davet Et / Davet Kodu özelliğini kullanırsanız, anonim rastgele bir kurulum belirteci (sunucuda yalnızca SHA-256 özeti olarak tutulur) ve davet kodu durumu 5. bölümde açıklandığı şekilde işlenir. Uygulamayı sildiğinizde cihazdaki kopya silinir. Cihaz yedeklemesi açıksa (iOS'ta iCloud, Android'de Google yedeği) işletim sisteminiz bir kopyayı kişisel yedeğinizde tutabilir ve yeni cihaza geri yükleyebilir.</p>
 
         <h2>3. Reklamlar (Google AdMob) ve Rıza Yönetimi</h2>
         <p>REM Defence, Google AdMob (Google LLC) üzerinden isteğe bağlı ödüllü video reklamlar sunar. Bölgenize ve onay tercihlerinize bağlı olarak AdMob; reklam göstermek, sahtekarlığı önlemek ve gösterim sıklığını sınırlamak amacıyla cihaz reklam kimliklerini (Google Reklam Kimliği veya izin verildiyse Apple IDFA), IP tabanlı yaklaşık konumu, tanılama bilgilerini ve reklam etkileşim verilerini işleyebilir.</p>
@@ -161,8 +162,9 @@
         </ul>
         <p>Platform ödeme gizlilik metinlerini <a href="https://www.apple.com/legal/privacy/" rel="noopener noreferrer">apple.com/legal/privacy</a> ve <a href="https://policies.google.com/privacy" rel="noopener noreferrer">policies.google.com/privacy</a> adreslerinde inceleyebilirsiniz.</p>
 
-        <h2>5. Minimal Sunucu Saati Kontrolü</h2>
+        <h2>5. Sunucu Saati Kontrolü ve İsteğe Bağlı Davet Kodları</h2>
         <p>Süreli simya kuyruğu ve günlük ödüllerde saat manipülasyonunu önlemek amacıyla uygulama, Google bağlantı uç noktasından (<code>https://www.google.com/generate_204</code>) yalnızca standart HTTP <code>Date</code> başlığını okuyan minimal bir HTTPS isteği yapar. Bu istekte oyun kaydı veya kişisel profil verisi gönderilmez. Her web isteğinde olduğu gibi Google IP adresinizi ve standart HTTP istek başlıklarını görür.</p>
+        <p><strong>İsteğe Bağlı Arkadaşını Davet Et / Davet Kodları:</strong> Davet kartını açtığınızda veya kullandığınızda uygulama; ad, e-posta, telefon veya reklam kimliği içermeyen rastgele anonim bir kurulum belirtecini (sunucuda yalnızca SHA-256 özeti olarak saklanır), girilen davet kodunu ve geçilen gece sayısını yalnızca davet kodu üretmek, 3. Gece koşulunu doğrulamak, oyun içi ödülleri teslim etmek ve kötüye kullanımı önlemek amacıyla Cloudflare Workers + D1 altyapımıza iletir. İstek hızı sınırlaması için IP adresinizin geçici SHA-256 özeti kısa süreli kullanılabilir.</p>
 
         <h2>6. Çocukların Gizliliği</h2>
         <p>REM Defence özellikle 13 yaş altındaki çocuklara yönelik değildir ve çocuklardan bilerek kişisel veri toplamayız. Bir çocuğun bize kişisel veri gönderdiğini düşünüyorsanız <a href="mailto:support@remdefence.com">support@remdefence.com</a> adresinden bizimle iletişime geçin.</p>
@@ -174,10 +176,10 @@
         <p>Kişisel verileriniz aşağıdaki hukuki sebeplere dayanılarak işlenir:</p>
         <ul>
           <li><strong>Kişiselleştirilmiş reklam:</strong> iOS'ta yalnız ATT ile izin verirseniz; AB/AEA, Birleşik Krallık ve İsviçre'de yalnız UMP formundaki onayınızla. Diğer bölgelerde (Türkiye dahil) Android'de Google, reklamları reklam kimliğinize göre kişiselleştirebilir; bunu cihazınızın Reklamlar ayarından reklam kimliğinizi silerek her zaman kapatabilirsiniz.</li>
-          <li><strong>Reklam gösterimi, sahtekarlık önleme ve saat kontrolü:</strong> oyunun güvenliğini, adilliğini ve sürdürülebilirliğini sağlamaya yönelik meşru menfaat.</li>
+          <li><strong>Reklam gösterimi, sahtekarlık önleme, saat kontrolü ve davet kodu doğrulaması:</strong> oyunun güvenliğini, adilliğini ve sürdürülebilirliğini sağlamaya yönelik meşru menfaat.</li>
           <li><strong>Uygulama içi satın alım ve ürün teslimi:</strong> bir sözleşmenin kurulması ve ifası.</li>
         </ul>
-        <p><strong>Yurt dışına aktarım:</strong> Kullanılan reklam, ödeme ve zaman kontrolü hizmetleri nedeniyle teknik veriler ve işlem bilgileri, ABD merkezli Google LLC (AdMob, UMP, Google Play, <code>google.com</code>) ve Apple Inc. (App Store / StoreKit) altyapılarına ilgili sağlayıcıların yayınladığı güvenlik ve aktarım mekanizmaları kapsamında aktarılabilir.</p>
+        <p><strong>Yurt dışına aktarım:</strong> Kullanılan reklam, ödeme, zaman kontrolü ve isteğe bağlı davet kodu hizmetleri nedeniyle teknik veriler ve işlem bilgileri, ABD merkezli Google LLC (AdMob, UMP, Google Play, <code>google.com</code>), Apple Inc. (App Store / StoreKit) ve Cloudflare, Inc. (Cloudflare Workers / D1) altyapılarına ilgili sağlayıcıların yayınladığı güvenlik ve aktarım mekanizmaları kapsamında aktarılabilir.</p>
         <p><strong>6698 sayılı KVKK 11. madde kapsamındaki haklarınız:</strong></p>
         <ul>
           <li>Kişisel verilerinizin işlenip işlenmediğini öğrenme,</li>
