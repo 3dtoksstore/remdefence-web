@@ -250,7 +250,7 @@
     },
     workshop: {
       img: "/assets/img/workshop.jpg",
-      alt: "REM Defence Workshop screen displaying the Astral Spire and 5-slot tower deck loadout"
+      alt: "REM Defence Workshop Keeper screen displaying 3-slot Keeper Equipment, craftable cloaks, and 5 Unicorn Keeper looks"
     },
     alchemy: {
       img: "/assets/img/alchemy-altar.jpg",
