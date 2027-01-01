@@ -238,7 +238,7 @@
   var REALMS = {
     sanctuary: {
       img: "/assets/img/hero-night.jpg",
-      alt: "Night Sanctuary realm in REM Defence with moonlit terraces and twin waterfalls"
+      alt: "Night Sanctuary realm in REM Defence featuring the winged Unicorn Dream Keeper, aura ring, and moonlit terraces"
     },
     library: {
       img: "/assets/img/realm-library.jpg",
@@ -263,6 +263,10 @@
     dawn: {
       img: "/assets/img/realm-dawn.jpg",
       alt: "Eternal Waking daylight marble temple realm in REM Defence"
+    },
+    mirage: {
+      img: "/assets/img/realm-mirage.jpg",
+      alt: "Mirror Mirage Realm 11 in REM Defence with twin bridges, three v1.1 towers, and the Unicorn Dream Keeper"
     }
   };
 
