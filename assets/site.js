@@ -221,12 +221,12 @@
     "eternal-waking": {
       group: "bosses",
       img: "/assets/img/portraits/eternal-waking.png",
-      enTag: "Final Boss",
-      trTag: "Final Patronu",
+      enTag: "Realm 10 Boss",
+      trTag: "10. Diyar Patronu",
       enName: "Eternal Waking",
       trName: "Ebedi Uyanış",
-      enDesc: "The supreme nightmare guarding the 100th night with devastating core heartbeat impact.",
-      trDesc: "100. geceyi koruyan ve çekirdek nabzını sarsan en güçlü kabus patronu.",
+      enDesc: "A towering nightmare guarding the 100th night with devastating core heartbeat impact.",
+      trDesc: "100. geceyi koruyan ve çekirdek nabzını sarsan dev kâbus patronu.",
       stats: [
         { en: "Base HP", tr: "Temel Can", v: "2,850" },
         { en: "Pulse", tr: "Nabız Dalgası", v: "+6.0" },
